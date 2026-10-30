@@ -65,7 +65,6 @@ public class SocketTCPServer {
             Logger.getLogger(SocketTCPServer.class.getName()).log(Level.SEVERE, null, ex);
         }
 
-
     }
 
 }
