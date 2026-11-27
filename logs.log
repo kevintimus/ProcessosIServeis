@@ -1,0 +1,51 @@
+nov 14, 2026 6:42:43 P. M. FTP.Conexion crearFicheroDeLogs
+INFORMACIÓN: Se ha clicado el nº6
+nov 14, 2026 9:02:46 P. M. FTP.Conexion crearFicheroDeLogs
+INFORMACIÓN: Se ha clicado el nº6
+nov 14, 2026 9:03:45 P. M. FTP.Conexion crearFicheroDeLogs
+INFORMACIÓN: Se ha clicado el nº6
+nov 14, 2026 9:04:56 P. M. FTP.Conexion crearFicheroDeLogs
+INFORMACIÓN: Se ha clicado el nº6
+nov 14, 2026 9:04:59 P. M. FTP.Conexion guardarError
+GRAVE: Error al subir el archivo
+java.io.FileNotFoundException: archivoSALTARERROR.txt (El sistema no puede encontrar el archivo especificado)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:216)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:157)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:111)
+	at FTP.Conexion.crearFixero(Conexion.java:132)
+	at FTP.MainFTP.main(MainFTP.java:71)
+
+nov 22, 2026 7:17:14 P. M. PruebasExamen1.PruebasExamen.logs guardarError
+GRAVE: Decryption error
+javax.crypto.BadPaddingException: Decryption error
+	at java.base/sun.security.rsa.RSAPadding.unpadV15(RSAPadding.java:369)
+	at java.base/sun.security.rsa.RSAPadding.unpad(RSAPadding.java:282)
+	at java.base/com.sun.crypto.provider.RSACipher.doFinal(RSACipher.java:372)
+	at java.base/com.sun.crypto.provider.RSACipher.engineDoFinal(RSACipher.java:406)
+	at java.base/javax.crypto.Cipher.doFinal(Cipher.java:2205)
+	at PruebasExamen1.Prueba2.serverSSL.rebreDades(serverSSL.java:79)
+	at PruebasExamen1.Prueba2.MainPrueba2.main(MainPrueba2.java:45)
+
+nov 22, 2026 10:27:18 P. M. PruebasExamen1.LastDance.log guardarError
+GRAVE: Illegal base64 character 5b
+java.lang.IllegalArgumentException: Illegal base64 character 5b
+	at java.base/java.util.Base64$Decoder.decode0(Base64.java:848)
+	at java.base/java.util.Base64$Decoder.decode(Base64.java:566)
+	at java.base/java.util.Base64$Decoder.decode(Base64.java:589)
+	at PruebasExamen1.LastDance.server.verificar(server.java:55)
+	at PruebasExamen1.LastDance.server.subirClaveFTP(server.java:31)
+	at PruebasExamen1.LastDance.Main3.main(Main3.java:31)
+
+nov 22, 2026 10:28:18 P. M. PruebasExamen1.LastDance.log guardarError
+GRAVE: Illegal base64 character 5b
+java.lang.IllegalArgumentException: Illegal base64 character 5b
+	at java.base/java.util.Base64$Decoder.decode0(Base64.java:848)
+	at java.base/java.util.Base64$Decoder.decode(Base64.java:566)
+	at java.base/java.util.Base64$Decoder.decode(Base64.java:589)
+	at PruebasExamen1.LastDance.server.verificar(server.java:55)
+	at PruebasExamen1.LastDance.server.subirClaveFTP(server.java:31)
+	at PruebasExamen1.LastDance.Main3.main(Main3.java:31)
+
+nov 22, 2026 11:11:41 P. M. PruebasExamen1.PruebasExamen.logs guardarLogRandom
+ADVERTENCIA: El archivo a sido alterado
