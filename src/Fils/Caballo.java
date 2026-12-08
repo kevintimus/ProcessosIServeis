@@ -80,4 +80,5 @@ public class Caballo extends Thread {
 
         System.out.println(Duration.between(inicio, Instant.now()).toMillis());
     }
+
 }
